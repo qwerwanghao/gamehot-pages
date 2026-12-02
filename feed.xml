@@ -97,17 +97,6 @@
       <author>noreply@localhost (&#x673a;&#x6838;)</author>
     </item>
     <item>
-      <title><![CDATA[《宝可梦 Champions》1.3.0 更新已在 Switch 推送，Regulation Set M-D 新增 24 只宝可梦]]></title>
-      <link>https://qwerwanghao.github.io/gamehot-pages/items/tis5nwyvkio0fwiadbf2f8ei6/</link>
-      <description>&lt;p&gt;&#x5b9d;&#x53ef;&#x68a6; Champions &#x5df2;&#x5728; Switch &#x5e73;&#x53f0;&#x63a8;&#x9001; 1.3.0 &#x7248;&#x672c;&#x66f4;&#x65b0;&#xff0c;&#x8fd9;&#x662f;&#x5305;&#x542b;&#x6280;&#x80fd;&#x8c03;&#x6574;&#x4e0e;&#x90e8;&#x5206;&#x5b9d;&#x53ef;&#x68a6;&#x5e73;&#x8861;&#x6027;&#x4fee;&#x6539;&#x7684;&#x66f4;&#x65b0;&#x3002;&#x968f; Regulation Set M-D &#x66f4;&#x6362;&#xff0c;&#x6e38;&#x620f;&#x5c06;&#x52a0;&#x5165; 24 &#x53ea;&#x65b0;&#x589e;&#x5b9d;&#x53ef;&#x68a6;&#x53ca;&#x66f4;&#x591a; Mega &#x8fdb;&#x5316;&#x5f62;&#x6001;&#x3002;&lt;/p&gt;
-&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;via GAMEHOT &#xb7; &lt;a href=&quot;https://qwerwanghao.github.io/gamehot-pages/items/tis5nwyvkio0fwiadbf2f8ei6/&quot;&gt;https://qwerwanghao.github.io/gamehot-pages/items/tis5nwyvkio0fwiadbf2f8ei6/&lt;/a&gt;&lt;/p&gt;</description>
-      <category>&#x66f4;&#x65b0;&#x4e0e; DLC</category>
-      <pubDate>Wed, 02 Dec 2026 02:55:00 GMT</pubDate>
-      <guid isPermaLink="false">tis5nwyvkio0fwiadbf2f8ei6</guid>
-      <author>noreply@localhost (Nintendo Life)</author>
-    </item>
-    <item>
       <title><![CDATA[2026 OWCS 世界总决赛在广州开赛，为期五天]]></title>
       <link>https://qwerwanghao.github.io/gamehot-pages/items/n675m79oijt9vcj9bwjh1idm2/</link>
       <description>&lt;p&gt;&#x5b88;&#x671b;&#x5148;&#x950b;&#x51a0;&#x519b;&#x7cfb;&#x5217;&#x8d5b; 2026 &#x4e16;&#x754c;&#x603b;&#x51b3;&#x8d5b;&#x5f00;&#x8d5b;&#xff0c;&#x5171;&#x4e94;&#x5929;&#x6bd4;&#x8d5b;&#x3002;&#x5e7f;&#x5dde;&#x65f6;&#x533a;&#x8d5b;&#x7a0b;&#x4e3a; 12 &#x6708; 2 &#x65e5; 11:30 AM &#x81f3; 12 &#x6708; 6 &#x65e5; 8:00 PM&#xff0c;&#x5b98;&#x65b9;&#x540c;&#x6b65;&#x53d1;&#x5e03;&#x89c2;&#x8d5b;&#x6307;&#x5357;&#x53ca;&#x8d5b;&#x7a0b;&#x6bd4;&#x5206;&#x9875;&#x9762;&#x94fe;&#x63a5;&#x3002;&lt;/p&gt;
@@ -557,6 +546,17 @@
       <pubDate>Tue, 01 Dec 2026 07:54:33 GMT</pubDate>
       <guid isPermaLink="false">tf8xk2bovee9f26aivmy5qwwx</guid>
       <author>noreply@localhost (TechPowerUp News)</author>
+    </item>
+    <item>
+      <title><![CDATA[GE-Proton 11-16 发布，修复 DXVK 着色器损坏问题并改进 Wayland 支持]]></title>
+      <link>https://qwerwanghao.github.io/gamehot-pages/items/r6k1gjm9xtyhvfsaild0trsqs/</link>
+      <description>&lt;p&gt;&#x793e;&#x533a;&#x7ef4;&#x62a4;&#x7684; Windows &#x6e38;&#x620f;&#x517c;&#x5bb9;&#x5c42; GE-Proton 11-16 &#x53d1;&#x5e03;&#xff0c;&#x8ddd; 11-15 &#x4ec5;&#x4e24;&#x5929;&#x3002;DXVK &#x66f4;&#x65b0;&#x81f3; v3.2-11&#x3001;vkd3d-proton &#x4ea6;&#x6709;&#x66f4;&#x65b0;&#xff0c;&#x91c7;&#x7528;&#x4e0a;&#x6e38; dxbc-spirv &#x4fee;&#x590d;&#x4e86; 11-15 &#x5f15;&#x5165;&#x7684;&#x7740;&#x8272;&#x5668;&#x9519;&#x8bef;&#x7f16;&#x8bd1;&#x95ee;&#x9898;&#xff0c;&#x53d7;&#x5f71;&#x54cd;&#x6e38;&#x620f;&#x5305;&#x62ec;&#x6218;&#x8230;&#x4e16;&#x754c;&#x3001;&#x6700;&#x7ec8;&#x5e7b;&#x60f3;14&#x3001;&#x539f;&#x795e;&#x3001;&#x7edd;&#x533a;&#x96f6;&#x3001;&#x6218;&#x9524;&#x98ce;&#x683c;&#x5916;&#x7684; Warframe &#x7b49;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.gamingonlinux.com/2026/12/ge-proton-11-16-brings-upgrades-for-dxvk-vkd3d-proton-and-more-wayland-fixes/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMEHOT &#xb7; &lt;a href=&quot;https://qwerwanghao.github.io/gamehot-pages/items/r6k1gjm9xtyhvfsaild0trsqs/&quot;&gt;https://qwerwanghao.github.io/gamehot-pages/items/r6k1gjm9xtyhvfsaild0trsqs/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Tue, 01 Dec 2026 07:51:16 GMT</pubDate>
+      <guid isPermaLink="false">r6k1gjm9xtyhvfsaild0trsqs</guid>
+      <author>noreply@localhost (GamingOnLinux)</author>
     </item>
   </channel>
 </rss>
