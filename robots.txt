@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /search/
+Disallow: /starred/
+Disallow: /filtered/
+Disallow: /groups/
+Disallow: /report-data/
+
+Sitemap: https://gamesnews.top/sitemap.xml

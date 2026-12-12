@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>GAMESNEWS Weekly Roundup</title>
+    <link>https://gamesnews.top/weekly/</link>
+    <description>Weekly gaming roundup published Mondays at 10:00 UTC+8 from the past week&apos;s daily digests, keeping the latest 12 issues.</description>
+    <language>en</language>
+    <atom:link href="https://gamesnews.top/feed/weekly.xml" rel="self" type="application/rss+xml"/>
+    <ttl>180</ttl>
+    <generator>GAMESNEWS</generator>
+
+  </channel>
+</rss>
